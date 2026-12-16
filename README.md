@@ -1,4 +1,4 @@
-## Hi there 👋 I am Soham Setia,an aspiring Data Scientist.
+## Hi there 👋 I am Soham Setia,an aspiring Software Engineer.
 (Cloud Engineer||DevOps Engineer||Data Analyst)
 
 
